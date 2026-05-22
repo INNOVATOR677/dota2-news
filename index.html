@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dota 2 News Hub — Свежие новости и мета 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="cursor-glow"></div>
+  
+  <header>
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 2a15 15 0 0 0 0 20 15 15 0 0 0 0-20z"/>
+            <path d="M2 12h20"/>
+            <path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">DOTA<span>2</span></span>
+          <span class="logo-sub">NEWS HUB</span>
+        </div>
+      </div>
+      <nav>
+        <a href="#home" class="active">Новости</a>
+        <a href="#patches">Патчи</a>
+        <a href="#tournaments">Турниры</a>
+        <a href="#heroes">Мета</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="live-dot"></span>
+          АКТУАЛЬНО НА МАЙ 2026
+        </div>
+        <h1>Dota 2 <span class="gradient-text">7.41с</span></h1>
+        <p>Актуальная мета, свежие турниры и последние новости из мира Dota 2. Всё, что нужно знать прямо сейчас.</p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">7.41с</span>
+            <span class="stat-label">Текущий патч</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">125+</span>
+            <span class="stat-label">Героев</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">#1</span>
+            <span class="stat-label">Night Stalker</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="news">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">🔥 СВЕЖАК</div>
+        <h2>Новости Dota 2</h2>
+        <p>Главные события мая 2026</p>
+      </div>
+      <div class="news-grid" id="newsGrid"></div>
+    </div>
+  </section>
+
+  <section id="patches" class="patches">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">📦 ИСТОРИЯ ПАТЧЕЙ</div>
+        <h2>Что изменилось в игре</h2>
+        <p>От 7.41 до 7.41с — главные изменения</p>
+      </div>
+      <div class="patches-timeline" id="patchesTimeline"></div>
+    </div>
+  </section>
+
+  <section id="tournaments" class="tournaments">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">🏆 АКТУАЛЬНЫЕ ТУРНИРЫ</div>
+        <h2>Кто где играет</h2>
+        <p>Расписание на май-сентябрь 2026</p>
+      </div>
+      <div class="tournaments-grid" id="tournamentsGrid"></div>
+    </div>
+  </section>
+
+  <section id="heroes" class="heroes">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">📊 МЕТА НЕДЕЛИ</div>
+        <h2>Лучшие герои патча 7.41с</h2>
+        <p>Винрейт по версии Dotabuff (май 2026)</p>
+      </div>
+      <div class="heroes-list" id="heroesList"></div>
+    </div>
+  </section>
+
+  <section id="insights" class="insights">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">🔍 ИНСАЙДЫ</div>
+        <h2>Слухи и аналитика</h2>
+        <p>Что обсуждают в комьюнити</p>
+      </div>
+      <div class="insights-grid" id="insightsGrid"></div>
+    </div>
+  </section>
+
+  <section class="subscribe">
+    <div class="container">
+      <div class="subscribe-card">
+        <div class="subscribe-icon">📧</div>
+        <h3>Будь в курсе первым</h3>
+        <p>Подпишись на рассылку и получай главные новости Dota 2 на почту</p>
+        <form id="subscribeForm">
+          <input type="email" placeholder="Твой email" required>
+          <button type="submit">Подписаться</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">
+            <span>🎮</span>
+            <span>DOTA<span>2</span> NEWS</span>
+          </div>
+          <p>Актуальные новости Dota 2. Следим за метой, турнирами и патчами 24/7.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="#home">Новости</a></li>
+            <li><a href="#patches">Патчи</a></li>
+            <li><a href="#tournaments">Турниры</a></li>
+            <li><a href="#heroes">Мета</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Соцсети</h4>
+          <ul>
+            <li>📘 Telegram</li>
+            <li>📸 Discord</li>
+            <li>🐦 Twitter</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Dota 2 News Hub. Неофициальный фанатский проект. Данные обновлены 22.05.2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
